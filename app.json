@@ -1,6 +1,8 @@
 {
   "expo": {
     "name": "RedditClone",
+    "plugins": ["expo-router"],
+    "scheme": "notJustRedditClone",
     "slug": "RedditClone",
     "version": "1.0.0",
     "orientation": "portrait",
